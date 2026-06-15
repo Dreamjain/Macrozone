@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b20041c4-fa50-402a-92ce-fcb2699d4dc0"
+      }
+    },
+    "owner": "dreampachoris-team"
   }
 }
